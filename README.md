@@ -1,123 +1,85 @@
-<div id="header" align="center">
-  <img src="https://github.com/sergeikuz/sergeikuz/blob/main/08-55-43-_512.gif"/>
-</div>
-<div id="badges" align="center">
+# Сергей Кузнецов
 
-  
-  <a href="https://www.linkedin.com/in/sergei-kuznetsov-901175281/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
- 
-  <a href="https://t.me/Sergei_kuznetco">
-    <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Badge"/>
-  </a>
-  
-  
-  <a href="https://drive.google.com/file/d/1OSnNci-Vj1iH_94au7ZCYI9ITeguECpf/view?usp=sharing">
-    <img src="https://img.shields.io/badge/CV.ru-blue?style=for-the-badge"/>
-  </a>
-  
-  <a href="https://drive.google.com/file/d/1PBV4NfBbenBhnLlZR_t6J7Nh9O_pAPUU/view?usp=sharing">
-    <img src="https://img.shields.io/badge/CV.eng-blue?style=for-the-badge"/>
-  </a>
- 
- 
-</div>
-<div id="badges" align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=12B5F7&width=435&lines=I+am+a+Python+Developer;" alt="Typing SVG" /></a>
-</div>
+**Python Backend Developer | Django | FastAPI | PostgreSQL | Docker**
 
-<div id="badges" align="center">
-:man_technologist: About Me:
-System Engineer with more than 2 years of experience in IT industry.
-Proficient and experienced in support & implementation of different
-Server Platform solutions based on Windows Server and Linux.
-Experience supporting environments. Great self-development and
-learning ability.
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergei-kuznetsov-901175281/)
+[![Telegram](https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Sergei_kuznetco)
+[![CV (RU)](https://img.shields.io/badge/CV_RU-blue?style=for-the-badge)](https://drive.google.com/file/d/1OSnNci-Vj1iH_94au7ZCYI9ITeguECpf/view?usp=sharing)
+[![CV (EN)](https://img.shields.io/badge/CV_EN-blue?style=for-the-badge)](https://drive.google.com/file/d/1PBV4NfBbenBhnLlZR_t6J7Nh9O_pAPUU/view?usp=sharing)
 
+---
 
-## <img src = "https://cdn-icons-png.flaticon.com/512/6171/6171939.png" width="30" height="30"/>Nowdaws, I'm learning Python👋:
+## 👨‍💻 Обо мне
 
-•🤝 Team Player: I thrive in collaborative environments and enjoy sharing knowledge with my colleagues.
+Python-разработчик с 2+ годами опыта в enterprise-инфраструктуре. Осознанно перешёл из системного администрирования в backend-разработку после столкновения с задачами, не описанными в инструкциях.
 
-•🔍 Attention to Detail: I take pride in producing high-quality work and catching the little things that matter.
+Поддерживал POS-системы на 13 500+ терминалов в 10+ странах Европы и Северной Америки. В Хекслете реализовал 7+ веб-приложений на Django, Flask и FastAPI с CRUD, авторизацией, тестами и деплоем.
 
-•🧠 Adaptability: I can quickly adjust to new challenges and changing priorities, ensuring project success.
+- **Ищу:** Junior Python Backend Developer позицию
+- **Формат:** удалёнка / гибрид / офис
+- **Локация:** Россия, готов к релокации
 
-•📈 Continuous Learner: I’m always seeking to expand my skill set and stay updated with industry trends.
-## 
+---
 
-Technical skills 🚀:
+## 🛠️ Стек
 
-• Languages: Python, SQL
+| Категория | Технологии |
+|---|---|
+| **Languages** | Python, SQL |
+| **Frameworks** | Django, Flask, FastAPI |
+| **Databases** | PostgreSQL, SQLite |
+| **Testing** | PyTest, Playwright |
+| **DevOps** | Docker, Git, CI/CD (GitHub Actions), Linux |
+| **API** | REST API, OpenAPI, TypeSpec |
+| **Frontend** | HTML/CSS, JavaScript (базово), React + TypeScript (базово) |
 
-• Frameworks and libraries: Flask, Pytest, BeautifulSoup
+---
 
-• Frontend: HTML/CSS basic, Bootstrap
+## 🚀 Избранные проекты
 
-• Working with databases: PostgreSQL
+### [Calendar Booking App v1](https://github.com/sergeikuz/ai-for-developers-project-386)
+Fullstack-приложение для онлайн-бронирования встреч. Design-First подход: TypeSpec → OpenAPI → генерация TS-клиента.
 
-• Tools for teamwork: Git
+- **Стек:** FastAPI, React + TypeScript, Docker, Playwright, GitHub Actions
+- **Демо:** https://ai-for-developers-project-386-xtsy.onrender.com
 
-:wrench: Technologies & Tools:
+### [Calendar Booking App v2](https://github.com/sergeikuz/ai-for-developers-project-387)
+Улучшенная версия с ночным Lighthouse-аудитом и расширенным CI/CD pipeline.
 
+- **Стек:** FastAPI, React + TypeScript, Docker, Playwright, Lighthouse, GitHub Actions
 
-<div>
-  <a href="https://www.python.org">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/pyton.png?raw=true" alt="Postman" width="50" height="50"/></a>
-  </a>
-  <a href="https://www.linux.org">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/linux.png?raw=true" alt="Postman" width="50" height="50"/></a>
-  </a>
-  <a href="https://www.microsoft.com">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/windows.png?raw=true" alt="Postman" width="50" height="50"/></a>
-  </a>
-  <a href="https://www.postgresql.org">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/sql.png?raw=true" alt="Postman" width="50" height="50"/></a>
-  </a>
-  <a href="https://www.postgresql.org">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/postgresql_original_wordmark_logo_icon_146392.png?raw=true" alt="Postman" width="50" height="50"/></a>
-  </a>
-  <a href="https://flask.palletsprojects.com/en/stable">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/pocoo_flask_src_logo_icon_168043.png?raw=true" alt="Postman" width="50" height="50"/></a>
-  </a>
- <a href="https://github.com">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/git.png?raw=true" alt="Postman" width="50" height="50"/></a>
-  </a>
-<a href="https://getbootstrap.com">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/bootstrap_plain_wordmark_logo_icon_146620.png?raw=true" alt="Postman" width="50" height="50"/></a>
-  </a>
-  <a href="https://github.com/sergeikuz/web_services">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/web_services.png?raw=true" alt="Postman" width="50" height="50"/></a>
-  </a>
-  <a href="https://github.com/sergeikuz/bash">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/bash.png?raw=true" alt="Postman" width="50" height="50"/></a>
-  </a>
-  <a href="https://www.w3schools.com/css/">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/css3-01_icon-icons.com_50918.png?raw=true" alt="Postman" width="50" height="50"/></a>
-  </a>
-  <a href="https://en.wikipedia.org/wiki/HTML5">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/html.png?raw=true" alt="Postman" width="50" height="50"/></a>
-  </a>
-</div>
+### [Task Manager](https://github.com/sergeikuz/python-project-52)
+Система управления задачами с авторизацией, ролевой моделью, CRUD, фильтрацией и пагинацией.
 
-## My pet project:
-• <a href="https://github.com/sergeikuz/python-project-49">Brain Games: </a>
-the collection of 5 math mini-games
+- **Стек:** Django, PostgreSQL, PyTest, Bootstrap
+- **Демо:** развернуто на Render
 
-• <a href="https://github.com/sergeikuz/python-project-50">Calculus of differences: </a>
-the computer of the differences is a program that determines the difference between the two data structures.
+### [Page Analyzer](https://github.com/sergeikuz/python-project-83)
+Веб-приложение для анализа страниц на SEO-пригодность: мета-теги, заголовки, alt-атрибуты, отчёт с рекомендациями.
 
-• <a href="https://github.com/sergeikuz/python-project-83">Page analyzer: </a>
-is an online tool that assesses the compatibility of web pages with SEO practices, much like the functionality offered by PageSpeed Insights.
+- **Стек:** Flask, BeautifulSoup, Jinja2
 
-• <a href="https://github.com/sergeikuz/python-project-52">Task manager: </a>
-A Django-based task management system that allows users to create, track, and manage tasks with statuses and labels.
-## 
+### [Config File Diff](https://github.com/sergeikuz/python-project-50)
+CLI-утилита для сравнения JSON/YAML конфигурационных файлов с визуализацией различий.
 
-## Connect with me:
-  <a href="https://t.me/Sergei_kuznetco">
-    <img src="https://github.com/sergeikuz/sergeikuz/blob/main/telegram_logo_icon_168691.png?raw=true" alt="Postman" width="100" height="75"/></a>
-  </a>
-  
+- **Стек:** Python, JSON, YAML
+
+### [Brain Games](https://github.com/sergeikuz/python-project-49)
+Набор из 5 консольных мини-игр на логику и математику.
+
+- **Стек:** Python
+
+---
+
+## 📊 Статистика
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sergeikuz&show_icons=true&theme=default)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sergeikuz&layout=compact&theme=default)](https://github.com/anuraghazra/github-readme-stats)
+
+---
+
+## 📫 Контакты
+
+- **Telegram:** [@Sergei_kuznetco](https://t.me/Sergei_kuznetco)
+- **LinkedIn:** [sergei-kuznetsov-901175281](https://www.linkedin.com/in/sergei-kuznetsov-901175281/)
+- **Email:** kono888art@gmail.com
