@@ -4,8 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergei-kuznetsov-901175281/)
 [![Telegram](https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Sergei_kuznetco)
-[![CV (RU)](https://img.shields.io/badge/CV_RU-blue?style=for-the-badge)](https://drive.google.com/file/d/1OSnNci-Vj1iH_94au7ZCYI9ITeguECpf/view?usp=sharing)
-[![CV (EN)](https://img.shields.io/badge/CV_EN-blue?style=for-the-badge)](https://drive.google.com/file/d/1PBV4NfBbenBhnLlZR_t6J7Nh9O_pAPUU/view?usp=sharing)
+[![CV](https://img.shields.io/badge/CV-blue?style=for-the-badge)](https://disk.yandex.ru/i/lSWnt709ha6YZQ)
 
 ---
 
