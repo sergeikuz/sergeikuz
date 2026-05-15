@@ -71,13 +71,6 @@ CLI-утилита для сравнения JSON/YAML конфигурацио�
 
 ---
 
-## 📊 Статистика
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sergeikuz&show_icons=true&theme=default)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sergeikuz&layout=compact&theme=default)](https://github.com/anuraghazra/github-readme-stats)
-
----
-
 ## 📫 Контакты
 
 - **Telegram:** [@Sergei_kuznetco](https://t.me/Sergei_kuznetco)
