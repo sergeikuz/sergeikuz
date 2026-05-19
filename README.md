@@ -47,6 +47,11 @@ Fullstack-приложение для онлайн-бронирования вс
 
 - **Стек:** FastAPI, React + TypeScript, Docker, Playwright, Lighthouse, GitHub Actions
 
+### [Ansible Project](https://github.com/sergeikuz/ansible-project-76)
+Деплой Docker + Redmine на 2 ВМ в Yandex Cloud за Application Load Balancer с мониторингом DataDog.
+
+- **Стек:** Ansible, Docker, Yandex Cloud, DataDog, Nginx
+
 ### [Task Manager](https://github.com/sergeikuz/python-project-52)
 Система управления задачами с авторизацией, ролевой моделью, CRUD, фильтрацией и пагинацией.
 
